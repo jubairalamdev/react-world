@@ -1,0 +1,12 @@
+.countryCard {
+    border: 2px solid saddlebrown;
+    margin: 20px;
+    width: fit-content;
+    height: fit-content;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.countryCard-visited {
+    background-color: rgba(139, 69, 19, 0.212);
+}
